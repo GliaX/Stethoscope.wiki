@@ -2,4 +2,7 @@ Welcome to the Stethoscope wiki!
 
 # Research and development
 * [[Patent search]]
-* [[Review of Literature: Cutting edge of stethoscope design]]
+* [[Review of literature]]
+
+# Management
+* [[Library sharing]] - Information about sharing our patents and bibliography
