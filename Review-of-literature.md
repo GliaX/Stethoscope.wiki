@@ -1,4 +1,5 @@
 # Search terms / medline script
+stethoscope design
 
 Abenson, Denis. "A high-fidelity electronic stethoscope." JAMA 218.5 (1971): 741-741.
 http://jama.jamanetwork.com/article.aspx?articleid=339694
