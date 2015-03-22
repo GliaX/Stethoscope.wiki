@@ -32,3 +32,28 @@ Secrest, Rose. "Stethoscope." How Products Are Made. 1994. Encyclopedia.com. 30 
 
 Zhang, Honghai, et al. "Design of a flexible stethoscope sensor skin based on MEMS technology." Electronic Packaging Technology, 2006. ICEPT'06. 7th International Conference on. IEEE, 2006.
 http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=4198956&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D4198956
+
+Stethoscope testing 
+
+Korhonen, Pekka, et al. "Frequency Response Measurements on Commercially Available Stethoscopes" Medical & Biological Engineering & Computing, 1996. http://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CB4QFjAA&url=http%3A%2F%2Fwww.isbem.org%2Fconf%2F1996%2F1996nbc%2F1-1-6-07.pdf&ei=cD8PVZTlIsLvgwSgqIPYBw&usg=AFQjCNGHbJhDF9I2A2qA9zKEM74u62Cysg&bvm=bv.88528373,d.eXY
+
+Lok, Charmaine, Morgan, Christopher, and Ranganathan, Narasimhan. " The Accuracy and Interobserver Agreement in Detecting the 'Gallop Sounds by Cardiac Ausculation" Chest, 1998. http://www.ncbi.nlm.nih.gov/pubmed/9824002
+
+Groom, D, Charleston, S. "Comparative efficiency of stethoscopes." Department of Medicine, Medical College of South Carolina, 1963. http://www.ncbi.nlm.nih.gov/pubmed/14204317
+
+Kindig, J, Beeson, T, Campbell, R, Andries, F, and Tavel, M. "Acoustical performance of the stethoscope: A comparative analysis" Curriculum in Cardiology, 1981. http://www.ncbi.nlm.nih.gov/pubmed/7102511
+
+Iverson, K, et al. "Effect of teaching and type of stethoscope on cardiac auscultatory performance." Clinic of Cardiology, 2006. http://www.ncbi.nlm.nih.gov/pubmed/16824835
+
+Kraman, S, Pressler, G, Pasterkamp, H, and Wodicka, G. "Design, Construction and Evaluation of a BioAcoustic Transducer Testing (BATT) System for Respiratory Sounds." IEEE Transactions on Biomedical Engineering, 53(8), 2006. http://www.ncbi.nlm.nih.gov/pubmed/16916109
+
+Ertel, P, Lawrence, M, Brown, R, Stern, A. "Stethoscope Acoustics." Circulation, 34, 1966. http://circ.ahajournals.org/content/34/5/899.full.pdf
+
+http://andries.com/test.htm
+
+"Stethoscopes: what are we hearing?" http://www.ncbi.nlm.nih.gov/pubmed/17849763
+
+http://www.google.ca/patents/US7289634
+
+
+
