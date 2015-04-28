@@ -74,5 +74,8 @@ http://andries.com/test.htm
 
 http://www.google.ca/patents/US7289634
 
+**State of the device**
+
+Welsby, P. & Earis, J. " Some high pitched thoughts on chest examination." 2001. Postgraduate Medical Journal, 77, 617-620. 
 
 
