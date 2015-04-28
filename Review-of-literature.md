@@ -39,7 +39,7 @@ Singh, Kuldeep & Abrol, Preeti. "Design and Development of a Digital Stethoscope
 Zhang, Honghai, et al. "Design of a flexible stethoscope sensor skin based on MEMS technology." Electronic Packaging Technology, 2006. ICEPT'06. 7th International Conference on. IEEE, 2006.
 http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=4198956&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D4198956
 
-**Stethoscope testing **
+**Stethoscope Testing**
 
 Abella, Manuel, Penney, David & Formolo John. "Comparison of the Acoustic Properties of Six Popular Stethoscopes". 1992. The Journal of the Acoustic Society of America, 91(4), 2224- 2228. 
 
