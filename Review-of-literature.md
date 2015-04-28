@@ -47,27 +47,25 @@ Ertel, Paul Y., et al. "Stethoscope acoustics I. The Doctor and His Stethoscope.
 
 Fontaine, Emmanuelle et al. "In-Flight Auscultation During Medical Air Evacuation: Comparison Between Traditional and Amplified Stethoscopes." 2014. Air Medical Journal Associates, 283-285. 
 
+Groom, D, Charleston, S. "Comparative efficiency of stethoscopes." Department of Medicine, Medical College of South Carolina, 1963. http://www.ncbi.nlm.nih.gov/pubmed/14204317
+
 Hampton, C. S., and A. Chaloner. "Which stethoscope?." British medical journal 4.5576 (1967): 388.
 http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1748695/ (NOTE: this is already cited above under Design as well.) 
 
-Kindig, John et al. "Acoustical Performance of the Stethoscope: A comparative Analysis." 1981. Curriculum in Cardiology, 269- 275. 
+Iverson, K, et al. "Effect of teaching and type of stethoscope on cardiac auscultatory performance." Clinic of Cardiology, 2006. http://www.ncbi.nlm.nih.gov/pubmed/16824835
 
-Korhonen, Pekka, et al. "Frequency Response Measurements on Commercially Available Stethoscopes" Medical & Biological Engineering & Computing, 1996. http://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CB4QFjAA&url=http%3A%2F%2Fwww.isbem.org%2Fconf%2F1996%2F1996nbc%2F1-1-6-07.pdf&ei=cD8PVZTlIsLvgwSgqIPYBw&usg=AFQjCNGHbJhDF9I2A2qA9zKEM74u62Cysg&bvm=bv.88528373,d.eXY
-
-Lok, Charmaine, Morgan, Christopher, and Ranganathan, Narasimhan. " The Accuracy and Interobserver Agreement in Detecting the 'Gallop Sounds by Cardiac Ausculation" Chest, 1998. http://www.ncbi.nlm.nih.gov/pubmed/9824002
-
-Groom, D, Charleston, S. "Comparative efficiency of stethoscopes." Department of Medicine, Medical College of South Carolina, 1963. http://www.ncbi.nlm.nih.gov/pubmed/14204317
+Johnston, Franklin & Kline, Edward. "An Acoustical Study of the Stethoscope.' 1938. University Hospital Bulletin, Ann Arbor, 128(4), 328- 339.
 
 Kindig, J, Beeson, T, Campbell, R, Andries, F, and Tavel, M. "Acoustical performance of the stethoscope: A comparative analysis" Curriculum in Cardiology, 1981. http://www.ncbi.nlm.nih.gov/pubmed/7102511
 
-Iverson, K, et al. "Effect of teaching and type of stethoscope on cardiac auscultatory performance." Clinic of Cardiology, 2006. http://www.ncbi.nlm.nih.gov/pubmed/16824835
-
-Johnston, Franklin & Kline, Edward. "An Acoustical Study of the Stethoscope.' 1938. University Hospital Bulletin, Ann Arbor, 128(4), 328- 339. 
+Korhonen, Pekka, et al. "Frequency Response Measurements on Commercially Available Stethoscopes" Medical & Biological Engineering & Computing, 1996. http://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CB4QFjAA&url=http%3A%2F%2Fwww.isbem.org%2Fconf%2F1996%2F1996nbc%2F1-1-6-07.pdf&ei=cD8PVZTlIsLvgwSgqIPYBw&usg=AFQjCNGHbJhDF9I2A2qA9zKEM74u62Cysg&bvm=bv.88528373,d.eXY
 
 Kraman, S, Pressler, G, Pasterkamp, H, and Wodicka, G. "Design, Construction and Evaluation of a BioAcoustic Transducer Testing (BATT) System for Respiratory Sounds." IEEE Transactions on Biomedical Engineering, 53(8), 2006. http://www.ncbi.nlm.nih.gov/pubmed/16916109
 
-Ertel, P, Lawrence, M, Brown, R, Stern, A. "Stethoscope Acoustics." Circulation, 34, 1966. http://circ.ahajournals.org/content/34/5/899.full.pdf
+Lok, Charmaine, Morgan, Christopher, and Ranganathan, Narasimhan. " The Accuracy and Interobserver Agreement in Detecting the 'Gallop Sounds by Cardiac Ausculation" Chest, 1998. http://www.ncbi.nlm.nih.gov/pubmed/9824002
 
+Rappaport, Maurice & Sprague, Howard. " The Effects of Tubing Bore on Stethoscope Efficiency." 1951. American Heart Journal, 605-609. 
+ 
 http://andries.com/test.htm
 
 "Stethoscopes: what are we hearing?" http://www.ncbi.nlm.nih.gov/pubmed/17849763
